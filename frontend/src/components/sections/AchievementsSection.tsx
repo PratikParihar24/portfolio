@@ -109,14 +109,14 @@ export default function AchievementsSection() {
     if (item.id === 'hackathons') {
       return (
         <p className="text-secondary text-xs sm:text-sm mt-1.5 leading-relaxed">
-          <span className="font-bold text-accent">GTU Ideathon & Sparkathon (Walmart) Finalist</span>. Led ideation, architecture, team coordination, and final jury pitch.
+          <span className="font-bold text-accent">GTU Ideathon Finalist</span>. Led ideation, architecture, team coordination, and final jury pitch.
         </p>
       )
     }
     if (item.id === 'leetcode') {
       return (
         <p className="text-secondary text-xs sm:text-sm mt-1.5 leading-relaxed">
-          Solved <span className="font-bold text-accent">160+ DSA problems</span> covering arrays, trees, graphs, dynamic programming, and system algorithms.
+          Solved <span className="font-bold text-accent">180+ DSA problems</span> covering arrays, trees, graphs, dynamic programming, and system algorithms.
         </p>
       )
     }
@@ -240,25 +240,28 @@ export default function AchievementsSection() {
                 className={`absolute -top-16 -right-16 w-48 h-48 bg-gradient-to-br ${theme.glow} rounded-full blur-2xl pointer-events-none group-hover:scale-125 transition-transform duration-700`} 
               />
 
-              {/* Card Header */}
-              <div className="relative z-10 flex items-center justify-between mb-4 sm:mb-6">
-                <span className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] sm:text-xs font-semibold border ${theme.pillBg}`}>
-                  {item.tag}
-                </span>
-                <div className={`p-2 rounded-xl bg-white dark:bg-zinc-900 border border-black/10 dark:border-white/10 shadow-xs ${theme.pillText} shrink-0`}>
-                  <Icon size={16} />
+              {/* Top Content Wrapper (keeps Card Header + Catchy Hook aligned across all 4 cards) */}
+              <div className="relative z-10 flex-1 flex flex-col">
+                {/* Card Header */}
+                <div className="flex items-center justify-between gap-2 min-h-[44px] mb-4 sm:mb-5">
+                  <span className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] sm:text-xs font-semibold border ${theme.pillBg}`}>
+                    {item.tag}
+                  </span>
+                  <div className={`p-2 rounded-xl bg-white dark:bg-zinc-900 border border-black/10 dark:border-white/10 shadow-xs ${theme.pillText} shrink-0`}>
+                    <Icon size={16} />
+                  </div>
                 </div>
-              </div>
 
-              {/* Metric & Info */}
-              <div className="relative z-10 mb-4 sm:mb-6">
-                <div className={`text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight bg-gradient-to-r ${theme.statGradient} bg-clip-text text-transparent`}>
-                  {item.stat}
+                {/* Metric & Info */}
+                <div className="mb-4 sm:mb-6">
+                  <div className={`text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight bg-gradient-to-r ${theme.statGradient} bg-clip-text text-transparent`}>
+                    {item.stat}
+                  </div>
+                  <h4 className="text-base sm:text-lg font-bold text-text-main mt-1.5 sm:mt-2">
+                    {item.title}
+                  </h4>
+                  {renderDescription(item)}
                 </div>
-                <h4 className="text-base sm:text-lg font-bold text-text-main mt-1.5 sm:mt-2">
-                  {item.title}
-                </h4>
-                {renderDescription(item)}
               </div>
 
               {/* Bottom Meta */}

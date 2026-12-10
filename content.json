@@ -320,22 +320,14 @@
             "date": "2022 – 2025"
         },
         {
-            "id": "isro-sac",
-            "stat": "38 / 500+",
-            "badge": "Top ~7% Selection",
-            "tag": "National Research",
-            "title": "ISRO Space Applications Centre (SAC)",
-            "label": "Selected for exclusive Deep-Dive Exposure Program at ISRO SAC.",
-            "date": "January 2026"
-        },
-        {
-            "id": "cgpa",
-            "stat": "9.51 / 10",
-            "badge": "Academic Record",
-            "tag": "University Topper",
-            "title": "Academic CGPA",
-            "label": "B.Tech Computer Science & Engineering, GTU. Consistent department top percentile.",
-            "date": "2023 – Present"
+            "id": "leetcode",
+            "stat": "180+",
+            "badge": "Problem Solving",
+            "tag": "Competitive Programming",
+            "title": "LeetCode Questions Solved",
+            "label": "Solved 180+ data structures & algorithms problems covering arrays, trees, dynamic programming, and graph theory.",
+            "url": "https://leetcode.com/u/PratikParihar24/",
+            "date": "Active"
         },
         {
             "id": "merit-scholarship",
@@ -347,23 +339,31 @@
             "date": "2023 – 2027"
         },
         {
+            "id": "cgpa",
+            "stat": "9.51 / 10",
+            "badge": "Academic Record",
+            "tag": "College Topper",
+            "title": "Academic CGPA",
+            "label": "B.Tech Computer Science & Engineering, GTU. Consistent department top percentile.",
+            "date": "2023 – Present"
+        },
+        {
             "id": "hackathons",
             "stat": "Finalist",
             "badge": "Team Lead",
             "tag": "Hackathons & Innovation",
             "title": "GTU Ideathon Finalist",
-            "label": "Led end-to-end ideation, architectural design, team coordination, and final jury pitch at GTU Ideathon & Sparkathon (Walmart).",
+            "label": "Led end-to-end ideation, architectural design, team coordination, and final jury pitch at GTU Ideathon.",
             "date": "2024"
         },
         {
-            "id": "leetcode",
-            "stat": "160+",
-            "badge": "Problem Solving",
-            "tag": "Competitive Programming",
-            "title": "LeetCode Questions Solved",
-            "label": "Solved 160+ data structures & algorithms problems covering arrays, trees, dynamic programming, and graph theory.",
-            "url": "https://leetcode.com/u/PratikParihar24/",
-            "date": "Active"
+            "id": "isro-sac",
+            "stat": "38 / 500+",
+            "badge": "Top ~7% Selection",
+            "tag": "National Research",
+            "title": "ISRO Space Applications Centre (SAC)",
+            "label": "Selected for exclusive Deep-Dive Exposure Program at ISRO SAC.",
+            "date": "January 2026"
         }
     ],
     "certifications": [
