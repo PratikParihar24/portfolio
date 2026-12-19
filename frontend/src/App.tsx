@@ -113,7 +113,7 @@ const NavBar = () => {
         initial={{ y: 0 }}
         animate={{ y: visible ? 0 : -90 }}
         transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-        className="fixed top-0 left-0 right-0 z-50 px-6 py-3.5 flex justify-between items-center border-b shadow-sm"
+        className="fixed top-0 left-0 right-0 z-50 px-4 sm:px-6 py-3 sm:py-3.5 flex justify-between items-center border-b shadow-sm"
         style={{ 
           backgroundColor: 'var(--navbar-bg)',
           backdropFilter: 'blur(16px)',
@@ -269,7 +269,7 @@ const NavBar = () => {
               animate={{ x: 0 }}
               exit={{ x: '-100%' }}
               transition={{ type: 'spring', damping: 25, stiffness: 200 }}
-              className="relative w-64 h-full border-r shadow-2xl flex flex-col p-6 gap-6"
+              className="relative w-[80vw] max-w-[280px] h-full border-r shadow-2xl flex flex-col p-5 sm:p-6 gap-6"
               style={{ 
                 backgroundColor: 'var(--navbar-bg)',
                 backdropFilter: 'blur(16px)',
@@ -427,7 +427,7 @@ function AmbientFlashlight() {
         filter: 'blur(60px)',
         mixBlendMode: theme === 'light' ? 'multiply' : 'screen',
       }}
-      className="fixed top-0 left-0 pointer-events-none rounded-full z-0 opacity-100"
+      className="hidden md:block fixed top-0 left-0 pointer-events-none rounded-full z-0 opacity-100"
     />
   )
 }

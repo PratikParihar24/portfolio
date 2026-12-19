@@ -64,14 +64,14 @@ export default function Home() {
   }
 
   return (
-    <div className="relative pb-32">
+    <div className="relative pb-24 sm:pb-32">
       {/* Storytelling scroll line connecting the sections */}
       <motion.div 
         className="absolute left-6 md:left-12 top-0 bottom-0 w-[2px] bg-accent/50 origin-top hidden md:block z-0"
         style={{ scaleY }}
       />
       
-      <div className="relative z-10 flex flex-col gap-16">
+      <div className="relative z-10 flex flex-col gap-10 sm:gap-16">
         <SectionTracker id="hero"><HeroSection /></SectionTracker>
         <SectionTracker id="about"><AboutSection /></SectionTracker>
         <SectionTracker id="experience"><ExperienceSection /></SectionTracker>
@@ -82,14 +82,14 @@ export default function Home() {
       </div>
 
       {/* Global Floating Skip Button on Bottom Right */}
-      <div className="fixed bottom-6 right-6 z-40">
+      <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40">
         <motion.button
           onClick={handleSkipSection}
           whileHover={{ scale: 1.1, y: -2 }}
           whileTap={{ scale: 0.95 }}
           title={isAtBottom ? "Back to top" : `Skip to next section`}
           aria-label={isAtBottom ? "Back to top" : "Skip to next section"}
-          className="w-12 h-12 rounded-full bg-accent text-zinc-950 flex items-center justify-center shadow-lg hover:shadow-xl transition-all cursor-pointer font-bold border-2 border-white dark:border-zinc-900 group"
+          className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-accent text-zinc-950 flex items-center justify-center shadow-lg hover:shadow-xl transition-all cursor-pointer font-bold border-2 border-white dark:border-zinc-900 group"
         >
           {isAtBottom ? (
             <ArrowUp size={20} className="transition-transform group-hover:-translate-y-0.5" />

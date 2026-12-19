@@ -61,9 +61,9 @@ export default function SkillsSection() {
   const { skills } = content
 
   return (
-    <section id="skills" className="py-16 max-w-5xl mx-auto px-6">
+    <section id="skills" className="py-12 sm:py-16 max-w-5xl mx-auto px-4 sm:px-6">
       {/* Header */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+      <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12 gap-3 sm:gap-4">
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-accent/10 text-accent border border-accent/20 mb-3">
             <Sparkles size={14} className="animate-pulse" />
@@ -93,7 +93,7 @@ export default function SkillsSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
               transition={{ delay: idx * 0.08, duration: 0.4 }}
-              className="rounded-3xl p-6 md:p-7 border border-black/10 dark:border-white/10 bg-white dark:bg-zinc-900 shadow-md hover:shadow-xl hover:border-accent/30 transition-all duration-300 relative group overflow-hidden"
+              className="rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-7 border border-black/10 dark:border-white/10 bg-white dark:bg-zinc-900 shadow-md hover:shadow-xl hover:border-accent/30 transition-all duration-300 relative group overflow-hidden"
             >
               {/* Subtle ambient light */}
               <div className="absolute top-0 right-0 w-36 h-36 bg-accent/5 rounded-full blur-2xl -mr-10 -mt-10 group-hover:bg-accent/15 transition-all duration-500 pointer-events-none" />
@@ -141,9 +141,9 @@ export default function SkillsSection() {
         })}
       </div>
 
-      <div className="mt-28">
+      <div className="mt-16 sm:mt-24 md:mt-28">
         <ScrollFadeText 
-          className="text-center text-3xl md:text-4xl font-curvy tracking-wide"
+          className="text-center text-2xl sm:text-3xl md:text-4xl font-curvy tracking-wide"
           style={{ 
             fontFamily: "'Caveat', cursive",
             color: 'var(--accent-color)',

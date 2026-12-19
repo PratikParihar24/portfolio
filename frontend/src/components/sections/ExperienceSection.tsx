@@ -22,9 +22,9 @@ export default function ExperienceSection() {
   if (!experience || experience.length === 0) return null
 
   return (
-    <section id="experience" className="py-16 max-w-5xl mx-auto px-6">
+    <section id="experience" className="py-12 sm:py-16 max-w-5xl mx-auto px-4 sm:px-6">
       {/* Header */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+      <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12 gap-3 sm:gap-4">
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-accent/10 text-accent border border-accent/20 mb-3">
             <Briefcase size={14} className="text-accent" />
@@ -53,7 +53,7 @@ export default function ExperienceSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.4, delay: idx * 0.1 }}
-            className="p-7 md:p-9 rounded-3xl border border-black/10 dark:border-white/10 bg-white dark:bg-zinc-900 shadow-md hover:shadow-xl hover:border-accent/30 transition-all duration-300 relative overflow-hidden group"
+            className="p-5 sm:p-7 md:p-9 rounded-2xl sm:rounded-3xl border border-black/10 dark:border-white/10 bg-white dark:bg-zinc-900 shadow-md hover:shadow-xl hover:border-accent/30 transition-all duration-300 relative overflow-hidden group"
           >
             {/* Top ambient glow */}
             <div className="absolute top-0 right-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl -mr-20 -mt-20 group-hover:bg-accent/10 transition-all duration-500 pointer-events-none" />
